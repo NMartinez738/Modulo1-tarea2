@@ -1,0 +1,13 @@
+1. mkdir semana 2
+2. cd semana 2
+3. pwd
+4. touch preguntas-semana2.txt
+5. touch reflexion-semana2.txt
+6. touch comandos-terminal.txt
+7. nano preguntas-semana2.txt
+8. nano reflexion-semana2.txt
+9. nano comandos-terminal.txt
+10. cat 
+11. git add
+12. git commit -m 
+13. git push 
